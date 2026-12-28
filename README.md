@@ -14,3 +14,6 @@ Outputs are hypothetical scenarios, not validated bids, feasibility studies, inv
 
 ## Contributing
 Open a public GitHub issue with a research question, hypothesis, test method, budget, safety and ethical considerations, success metrics, assumptions and references. Publish reproducible findings including negative results. Do not submit private information, copyrighted designs without permission, or unverified safety claims. Real construction requires qualified local engineers, architects, regulators, contractors and independent financial assessment.
+
+## License
+Software and its original documentation are released under the MIT license. External research data, designs, and contributions must identify their own rights and review status.
