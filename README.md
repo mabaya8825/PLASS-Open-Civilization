@@ -1,2 +1,16 @@
-# PLASS-Open-Civilization
-Open-source research and development for affordable living and sustainable communities
+# PLASS Open Civilization
+
+**Build communities. Share knowledge. Engineer abundance.**
+
+Founded by Michelle Abaya to foster public, open-source research into comfortable, affordable and sustainable living.
+
+## Run
+Open index.html in a browser, or serve the root through GitHub Pages. A web manifest, PNG icons and offline service worker enable installation on compatible browsers over HTTPS. The simulator runs locally with no account required.
+
+## Model
+The benchmark is 2,000 four-bedroom homes, USD 120,000 per house and lot, and a ten-year simulated construction/occupancy schedule. Parameters are editable. Infrastructure and public facilities must be funded before homes are completed. A one-year occupancy lag is applied. Average opening and closing occupancy determines annual modeled recurring tax revenue and variable service costs; fixed service costs begin in year 2. Capital expenditure is funded entirely by starting capital with a reserved contingency. Cumulative operating deficits need separate funding and are not deducted silently from building cash. No home sales receipts, loans, investment returns or company profits are assumed.
+
+Outputs are hypothetical scenarios, not validated bids, feasibility studies, investment advice, construction drawings or certified designs. The model omits specific land selection, financing, inflation, individual municipal approvals, employment demand and environmental assessments.
+
+## Contributing
+Open a public GitHub issue with a research question, hypothesis, test method, budget, safety and ethical considerations, success metrics, assumptions and references. Publish reproducible findings including negative results. Do not submit private information, copyrighted designs without permission, or unverified safety claims. Real construction requires qualified local engineers, architects, regulators, contractors and independent financial assessment.
