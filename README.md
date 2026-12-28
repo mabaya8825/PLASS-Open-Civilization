@@ -15,6 +15,9 @@ Outputs are hypothetical scenarios, not validated bids, feasibility studies, inv
 ## First research challenge
 [Research project 001: The $120,000 four-bedroom home challenge](research/001-four-bedroom-home.md). Open the Home Challenge 001 tab for public benchmarks, a target vs actual-bid worksheet, comparison methods, validation gates and CSV export. Target allocations are hypotheses, not supplier quotes.
 
+## Second research challenge
+[Research project 002: The Affordable Housing Factory](research/002-affordable-housing-factory.md). The Housing Factory 002 tab models annual factory throughput, site and order bottlenecks, direct workforce requirements, production and capital costs, and demand sensitivity. It replaces the structural-kit allowance only, not the entire house cost. Inputs are experimental assumptions, not verified quotes.
+
 ## Contributing
 Open a public GitHub issue with a research question, hypothesis, test method, budget, safety and ethical considerations, success metrics, assumptions and references. Publish reproducible findings including negative results. Do not submit private information, copyrighted designs without permission, or unverified safety claims. Real construction requires qualified local engineers, architects, regulators, contractors and independent financial assessment.
 
