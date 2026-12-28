@@ -12,6 +12,9 @@ The benchmark is 2,000 four-bedroom homes, USD 120,000 per house and lot, and a 
 
 Outputs are hypothetical scenarios, not validated bids, feasibility studies, investment advice, construction drawings or certified designs. The model omits specific land selection, financing, inflation, individual municipal approvals, employment demand and environmental assessments.
 
+## First research challenge
+[Research project 001: The $120,000 four-bedroom home challenge](research/001-four-bedroom-home.md). Open the Home Challenge 001 tab for public benchmarks, a target vs actual-bid worksheet, comparison methods, validation gates and CSV export. Target allocations are hypotheses, not supplier quotes.
+
 ## Contributing
 Open a public GitHub issue with a research question, hypothesis, test method, budget, safety and ethical considerations, success metrics, assumptions and references. Publish reproducible findings including negative results. Do not submit private information, copyrighted designs without permission, or unverified safety claims. Real construction requires qualified local engineers, architects, regulators, contractors and independent financial assessment.
 
